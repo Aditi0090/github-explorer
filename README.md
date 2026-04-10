@@ -1,16 +1,42 @@
-# React + Vite
+GitHub Explorer 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application to search GitHub users and explore their repositories.
 
-Currently, two official plugins are available:
+🔗 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://wondrous-donut-78414e.netlify.app/
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📌 Features
+🔍 Search GitHub users
+👤 View user profile with avatar
+📂 See repositories of selected user
+⭐ Sort repositories by stars and forks
+🔎 Filter repositories by language
+⏳ Loading, error, and empty states
+🌙 Dark mode toggle
+📄 Pagination (Next / Previous)
+🔖 Bookmark repositories (saved in localStorage)
+📊 View extra repository details
+🛠️ Tech Stack
+React.js
+JavaScript
+HTML & CSS
+GitHub REST API
+📡 APIs Used
+Search Users:
+https://api.github.com/search/users?q={query}
+User Repositories:
+https://api.github.com/users/{username}/repos
+🚀 How to Run Locally
+Clone the repository
+Install dependencies
+npm install
+Run the project
+npm run dev
+💡 What I Learned
+Working with APIs in React
+Using React Hooks (useState, useEffect)
+Handling loading and error states
+Implementing pagination
+Using localStorage for saving data
+Building responsive UI
