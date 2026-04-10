@@ -1,0 +1,36 @@
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  background-color: white;
+  color: black;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.dark {
+  background-color: #121212;
+  color: white;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  width: 300px;
+}
+
+select {
+  padding: 8px;
+  margin: 10px;
+}
+
+.dark input {
+  background-color: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+.dark select {
+  background-color: #333;
+  color: white;
+}
